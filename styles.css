@@ -1,144 +1,203 @@
-* {
-  box-sizing: border-box;
+/* Layout: the mishrashish-design structure (top bar → intro → about → projects → footer,
+   one centred column of cards) with a retro finish: dotted charcoal desk, square cards,
+   hard shadows, pixel type. Portrait = the design-site illustration as 64 × 64 pixel art. */
+:root {
+  --bg: #efe9dd;          /* light desk */
+  --dot: #d6cdbc;
+  --surface: #fbf8f1;
+  --line: #1a1a1a;        /* borders */
+  --shadow: #1a1a1a;      /* hard shadow */
+  --text: #1a1a1a;
+  --soft: #5e574c;
+  --green: #4f7f22;       /* draft-1 green, darkened for light paper */
+  --sun: #e0a521;         /* draft-1 yellow, deepened */
+  --chip: #efe7d8;
+  --font-pixel: "VT323", "Courier New", monospace;
+  --font-mono: "Space Mono", "Courier New", monospace;
+  --gap: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1a1a1a; --dot: #2a2a27; --surface: #222220; --line: #3b3a35; --shadow: #0b0b0a;
+    --text: #ece4d6; --soft: #a59d91; --green: #74a643; --sun: #fac658; --chip: #2c2b28;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1a1a1a; --dot: #2a2a27; --surface: #222220; --line: #3b3a35; --shadow: #0b0b0a;
+  --text: #ece4d6; --soft: #a59d91; --green: #74a643; --sun: #fac658; --chip: #2c2b28;
+  color-scheme: dark;
 }
 
-html,
+* { box-sizing: border-box; }
+html { background: var(--bg); }
 body {
-  margin: 0;
-  width: 100%;
-  min-height: 100%;
-}
-
-body {
-  display: flex;
-  flex-direction: column;
   min-height: 100vh;
-  background: #1a1a1a;
-  font-family: "Space Mono", monospace;
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--dot) 1px, transparent 1.2px);
+  background-size: 4px 4px;
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.65;
+  overflow-x: hidden;
 }
-
-.top-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: relative;
-  width: 100%;
-  height: 60px;
-  background: #74a643;
-  border: 3px solid #1a1a1a;
+.shell {
+  width: 100%; max-width: 780px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px 40px;
+  display: grid; gap: var(--gap);
 }
-
-.top-strip__square {
-  width: 60px;
-  flex: 0 0 60px;
-  align-self: stretch;
-  background: #fac658;
-  border: 3px solid #1a1a1a;
+.card {
+  background: var(--surface);
+  border: 2px solid var(--line);
+  box-shadow: 5px 5px 0 var(--shadow);
+  min-width: 0;
 }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--sun); outline-offset: 3px; }
 
-.top-strip__square--left {
-  margin: -3px 0 -3px -3px;
+/* ---------- top bar ---------- */
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 24px;   /* every card uses 24px left/right, so all edges line up */
 }
-
-.top-strip__square--right {
-  margin: -3px -3px -3px 0;
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
+.brand:hover span { color: var(--green); }
+.brand img { width: 27px; height: 21px; flex: none; image-rendering: pixelated; }   /* sleeping Billu's face, 9 × 7 pixels at 3 px each */
+.meta { display: flex; align-items: center; gap: 14px; color: var(--soft); font-size: 0.82rem; white-space: nowrap; }
+.meta time { color: var(--text); font-variant-numeric: tabular-nums; }
+.toggle {
+  width: 32px; height: 32px; display: grid; place-items: center;
+  background: var(--chip); color: var(--text);
+  border: 2px solid var(--line); cursor: pointer; padding: 0;
 }
+.toggle svg { width: 16px; height: 16px; }
+.toggle .moon { display: none; }
+.is-dark .toggle .sun { display: none; }
+.is-dark .toggle .moon { display: block; }
+@media (max-width: 520px) { .meta .place { display: none; } }
 
-.top-strip__label {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  height: 40px;
-  min-width: 290px;
-  padding: 0 24px;
-  border: 3px solid #1a1a1a;
-  background: #ffefd7;
-  color: #1a1a1a;
-  font-size: 0.95rem;
-  font-weight: 700;
-  line-height: 1;
-  text-align: center;
-  white-space: nowrap;
+/* ---------- intro ---------- */
+.intro { display: flex; gap: 24px; padding: 24px; align-items: stretch; position: relative; }
+.portrait {
+  flex: none; width: 196px; display: grid; gap: 6px; justify-items: center; align-content: start;
 }
-
-.hero-stage {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: 1 1 auto;
-  width: 100%;
-  min-height: calc(100vh - 80px);
-  padding: 24px;
+.portrait canvas {
+  width: 196px; height: 196px; display: block;   /* 192 px picture (64 × 3, so every pixel is exactly 3 × 3) + 2 px border each side */
+  box-sizing: border-box;
+  background: var(--chip); border: 2px solid var(--line);
+  cursor: pointer; image-rendering: pixelated;
 }
-
-.hero-stage__message {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.2em;
-  color: #e9dac6;
-  font-family: "VT323", monospace;
-  font-size: clamp(2.64rem, 6vw, 4.8rem);
-  line-height: 1;
-  text-align: center;
-  transform: translateY(-50px);
+/* text column runs the full height of the portrait; the GitHub button sits on its bottom edge */
+.intro__text { display: flex; flex-direction: column; gap: 16px; min-width: 0; padding-top: 8px; }   /* nudged down to sit visually level with the portrait */
+.intro__text .links { margin-top: auto; }
+.name {
+  font-family: var(--font-pixel); font-weight: 400;
+  font-size: clamp(2.6rem, 7vw, 4rem); line-height: 0.85; margin: 0;
+  text-box: cap alphabetic;   /* trim the font's empty space so the letters' tops line up with the portrait's top */
+  text-wrap: balance;
 }
-
-.hero-stage__line {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.14em;
-  min-height: 1em;
+.name .caret { display: inline-block; width: 0.08em; height: 0.72em; background: var(--green); margin-left: 0.1em; animation: blink 1s steps(1, end) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+.role { margin: 0; font-size: 0.95rem; }
+.role b { color: var(--green); }
+/* Artist → art site, Designer → design site: no underline, turns green on hover */
+.role a { text-decoration: none; }
+.role a:hover { color: var(--green); }
+.links { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 12px;
+  background: var(--chip); color: var(--text);
+  border: 2px solid var(--line);
+  box-shadow: 3px 3px 0 var(--shadow);
+  font: 700 0.8rem var(--font-mono); text-decoration: none;
+  transition: transform 0.08s, box-shadow 0.08s;
 }
-
-.hero-stage__text {
-  min-width: 1px;
-}
-
-.hero-stage__cursor {
-  display: none;
-  width: 0.16em;
-  height: 0.95em;
-  background: #74a643;
-  animation: blink-cursor 1s steps(1, end) infinite;
-}
-
-.hero-stage__cursor.is-active {
-  display: inline-block;
-}
-
-.sub-strip {
-  width: 100%;
-  height: 20px;
-  margin-top: auto;
-  background: #74a643;
-}
-
-@keyframes blink-cursor {
-  0%,
-  49% {
-    opacity: 1;
-  }
-
-  50%,
-  100% {
-    opacity: 0;
-  }
-}
-
+.btn:hover { transform: translate(-1px, -1px); box-shadow: 4px 4px 0 var(--shadow); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--shadow); }
+.btn--go { background: var(--green); color: #14130f; }
+.btn[aria-disabled="true"] { opacity: 0.5; pointer-events: none; box-shadow: none; }
 @media (max-width: 640px) {
-  .top-strip__label {
-    min-width: auto;
-    max-width: calc(100% - 160px);
-    padding: 0 12px;
-    font-size: 0.8rem;
-  }
+  .intro { flex-direction: column; align-items: center; text-align: center; }
+  .intro__text { align-items: center; padding-top: 0; }
+  .links { justify-content: center; }
+}
 
-  .hero-stage__message {
-    gap: 0.12em;
-  }
+/* ---------- section label (the design site's "pill", made retro) ---------- */
+.label {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 2px 10px;
+  background: var(--chip); border: 2px solid var(--line);
+  font-family: var(--font-pixel); font-size: 1.3rem; line-height: 1.2;
+}
+.label i { width: 8px; height: 8px; background: var(--green); }
+
+/* ---------- about ---------- */
+.about { padding: 20px 24px 24px; display: grid; gap: 14px; }
+
+/* ---------- Billu, asleep inside Ashish's card, in the bottom-right corner ----------
+   His picture is 22 × 20 pixels, drawn 4 px each: the cat lies in the top 12 rows (on the card's floor),
+   the 8 rows below are room for his tail to hang down over the card's bottom-right corner. */
+.billu {
+  position: absolute; right: -18px; bottom: -32px; z-index: 2;
+  width: 88px; height: 80px;
+  padding: 0; border: 0; background: none; cursor: pointer;
+}
+.billu img {
+  display: block; width: 100%; height: 100%; image-rendering: pixelated; pointer-events: none;
+  transform-origin: 50% 60%;   /* breathe from the card's edge, where he lies */
+}
+.billu.is-asleep img { animation: breathe 2.6s ease-in-out infinite; }
+@keyframes breathe { 50% { transform: scaleY(0.94); } }
+.billu .zzz {
+  position: absolute; left: 2px; top: 0;
+  font: 1.2rem/1 var(--font-pixel); color: var(--soft); pointer-events: none;
+  animation: zzz 2.6s ease-in-out infinite;
+}
+@keyframes zzz { 0% { opacity: 0; transform: translate(0, 6px); } 40% { opacity: 1; } 100% { opacity: 0; transform: translate(-8px, -12px); } }
+.billu:not(.is-asleep) .zzz { display: none; }
+.billu .say {
+  position: absolute; right: 18px; bottom: calc(100% + 4px);   /* grows leftwards, so it never runs off the screen */
+  padding: 0 8px; white-space: nowrap;
+  background: var(--surface); color: var(--text); border: 2px solid var(--line);
+  font: 1.15rem/1.35 var(--font-pixel); pointer-events: none;
+}
+@media (max-width: 520px) { .billu { right: -14px; bottom: -24px; width: 66px; height: 60px; } }   /* 3 px per pixel on phones */
+@media (prefers-reduced-motion: reduce) { .billu.is-asleep img, .billu .zzz { animation: none; } }
+.about p { margin: 0; }   /* text uses the card's full width */
+
+/* ---------- projects ---------- */
+.projects { padding: 20px 24px 24px; display: grid; gap: 16px; }
+.project {
+  display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 22px; align-items: stretch;
+  padding: 14px; border: 2px solid var(--line); background: var(--bg);
+}
+.project canvas {
+  width: 280px; height: 180px; max-width: 100%; display: block;
+  image-rendering: pixelated; border: 2px solid var(--line);
+}
+/* text runs the full height of the preview: title at its top, "Open Duet" on its bottom edge */
+.project__text { display: flex; flex-direction: column; gap: 12px; min-width: 0; padding-top: 8px; }
+.project__text .links { margin-top: auto; }
+.project h3 { font-family: var(--font-pixel); font-weight: 400; font-size: 2.4rem; line-height: 0.9; margin: 0; text-box: cap alphabetic; }
+.project p { margin: 0; }
+@media (max-width: 680px) {
+  .project { grid-template-columns: minmax(0, 1fr); }
+  .project canvas { width: 100%; height: auto; aspect-ratio: 14 / 9; }
+}
+
+/* ---------- footer ---------- */
+.foot {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px;
+  padding: 12px 24px; font-size: 0.8rem;
+}
+.foot b { font-weight: 700; }
+.foot .heart { color: var(--sun); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  .name .caret { animation: none; }
 }

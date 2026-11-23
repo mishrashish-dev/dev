@@ -2,38 +2,76 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>dev.mishrashish.com</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Ashish Mishra · mishrashish.dev</title>
+  <meta name="description" content="Ashish Mishra: artist and designer, learning to code by building small, useful web tools.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=VT323&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=VT323&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="top-strip">
-    <div class="top-strip__square top-strip__square--left" aria-hidden="true"></div>
-    <div class="top-strip__label">mishrashish.dev</div>
-    <div class="top-strip__square top-strip__square--right" aria-hidden="true"></div>
-  </header>
-  <main class="hero-stage">
-    <div
-      class="hero-stage__message"
-      aria-label="SITE NOT READY YET. TRY AGAIN AFTER COFFEE."
-    >
-      <div class="hero-stage__line">
-        <span class="hero-stage__text" data-text="SITE NOT READY YET"></span>
-        <span class="hero-stage__cursor" aria-hidden="true"></span>
+  <div class="shell">
+    <header class="card top">
+      <a class="brand" href="/">
+        <img id="logo" alt="" width="27" height="21">
+        <span>mishrashish.dev</span>
+      </a>
+      <div class="meta">
+        <span class="place">Siliguri, India</span>
+        <time id="clock">--:--</time>
+        <button class="toggle" id="toggle" type="button" aria-label="Switch light or dark mode">
+          <svg class="sun" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><rect x="2" y="2" width="4" height="4" fill="currentColor"/><rect x="3.5" y="0" width="1" height="1" fill="currentColor"/><rect x="3.5" y="7" width="1" height="1" fill="currentColor"/><rect x="0" y="3.5" width="1" height="1" fill="currentColor"/><rect x="7" y="3.5" width="1" height="1" fill="currentColor"/></svg>
+          <svg class="moon" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path d="M3 0h3v1h-2v1h-1v4h1v1h2v1h-3v-1h-1v-1h-1v-4h1v-1h1z" fill="currentColor"/></svg>
+        </button>
       </div>
-      <div class="hero-stage__line">
-        <span class="hero-stage__text" data-text="TRY AGAIN AFTER COFFEE"></span>
-        <span class="hero-stage__cursor" aria-hidden="true"></span>
+    </header>
+
+    <section class="card intro" aria-labelledby="name">
+      <button class="billu is-asleep" id="billu" type="button" aria-label="Billu the cat, asleep. Press to wake him.">
+        <img alt="" id="billuImg">
+        <span class="zzz" aria-hidden="true">z</span>
+        <span class="say" id="billuSay" hidden></span>
+      </button>
+      <div class="portrait">
+        <canvas id="ascii" width="64" height="64" role="img" aria-label="Ashish's illustrated portrait as pixel art; the eyes follow your pointer, click to change its colours"></canvas>
       </div>
-    </div>
-  </main>
-  <footer class="sub-strip" aria-hidden="true"></footer>
+      <div class="intro__text">
+        <h1 class="name" id="name">Ashish Mishra<span class="caret" aria-hidden="true"></span></h1>
+        <p class="role"><a href="https://mishrashish.art">Artist</a> &amp; <a href="https://mishrashish.design">Designer</a>,<br><b>learning to code</b> by building.</p>
+        <div class="links">
+          <a class="btn" href="https://github.com/mishrashish-dev">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card about" aria-labelledby="aboutLabel">
+      <span class="label" id="aboutLabel"><i aria-hidden="true"></i>About</span>
+      <p>For years, programming was a locked door: I knew it was there, but never had the chance to see what was behind it. Now, with AI as a patient teacher, I'm finally learning how it works, by building real things.</p>
+      <p>To be clear: I'm not a developer, a programmer or an expert. I don't want to fill the internet with vibe-coded slop. I want to understand what I make, and make things that mean something. It's a long journey, and I have deep respect for everyone who writes code for real.</p>
+      <p>I'm an artist, exploring the unknown.</p>
+    </section>
+
+    <section class="card projects" aria-labelledby="projLabel">
+      <span class="label" id="projLabel"><i aria-hidden="true"></i>Projects</span>
+      <article class="project">
+        <canvas id="duet" width="140" height="90" role="img" aria-label="Two video frames, tall and square, playing the same clip in sync"></canvas>
+        <div class="project__text">
+          <h3>Duet</h3>
+          <p>Review two video clips side by side, playing in sync, each in its real output frame. Built for checking ad creatives.</p>
+          <div class="links">
+            <a class="btn btn--go" href="duet/">Open Duet ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <footer class="card foot">
+      <span><b>mishrashish.dev</b> © 2026</span>
+      <span>Made with <span class="heart" aria-hidden="true">♥</span><span class="sr">love</span> and Billu</span>
+    </footer>
+  </div>
+
   <script src="script.js"></script>
 </body>
 </html>
