@@ -4,6 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>Duet</title>
+<!-- Tab icon (SVG) and home-screen icon (180px PNG, made by OS-Scratchpad/2026-11-26-duet-icons/make_icon.py); both are Duet's brand mark. -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231E1E1E'/><g transform='translate(3 3.5)'><rect x='2' y='7' width='11' height='15' rx='2.5' fill='none' stroke='%23ECECEC' stroke-width='2.2'/><rect x='11' y='3' width='11' height='19' rx='2.5' fill='%2374A643'/></g></svg>" />
+<link rel="apple-touch-icon" href="data:image/png;base64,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" />
 <script>
 (() => {
   const system = window.matchMedia('(prefers-color-scheme: dark)');
@@ -158,13 +161,17 @@ button, input, textarea, select { font: inherit; color: inherit; }
   /* Layout, players and the shortcut dialog. Player and dialog rules get their Direction B look in later build areas. */
   html,body{height:100%;overflow:hidden}
   *{box-sizing:border-box}
-  .app-frame{height:100vh;display:grid;grid-template-rows:minmax(0,1fr)}
+  /* dvh = the height actually visible, so a tablet's address bar can't push the Playback bar off-screen (vh stays for older browsers). */
+  .app-frame{height:100vh;height:100dvh;display:grid;grid-template-rows:minmax(0,1fr)}
   .app-main{height:100%;min-height:0}
   .app-shell{position:relative;display:grid;grid-template-columns:var(--panel-w,280px) minmax(0,1fr);align-items:stretch;height:100%;transition:grid-template-columns var(--t-mid) var(--ease)}
   .sidebar{position:relative;display:grid;grid-template-rows:40px auto minmax(0,1fr) auto auto 40px;min-height:0;overflow:hidden;background:var(--surface);color:var(--text);border-right:1px solid var(--line)}
   /* fitPlayers() raises the bottom padding to clear the Playback bar when it wraps onto two lines. */
   .stage{grid-column:2;position:relative;min-height:0;display:flex;flex-direction:column;justify-content:center;padding:16px 24px 60px;overflow:hidden}
   .players-row{display:flex;gap:40px;align-items:center;justify-content:center;flex-wrap:nowrap;flex:1;min-height:0;padding:4px 14px;overflow:visible}
+  /* Tall canvases (portrait tablets, phones): fitPlayers() stacks the players in two rows when that makes them bigger.
+     --row-max-w (set there) is just wide enough for the first row, so the rest wrap onto the second. */
+  .players-row.is-two-rows{flex-wrap:wrap;align-content:center;row-gap:24px;width:100%;max-width:var(--row-max-w,none);margin:0 auto}
   /* --fit-size is set by fitPlayers() so every visible player fits the canvas. */
   /* Players (build area 4). --fit-size is set by fitPlayers() so every visible player fits the canvas. */
   .aspect-player{--player-size:var(--fit-size,clamp(205px,24vw,392px));--player-aspect:1/1;width:var(--player-size);flex:0 0 auto;display:flex;flex-direction:column;gap:8px;align-items:stretch;position:relative;transition:translate var(--t-mid) var(--ease)}
@@ -209,6 +216,8 @@ button, input, textarea, select { font: inherit; color: inherit; }
   .player-caption{display:none;position:absolute;top:8px;left:8px;right:8px;z-index:2;align-items:center;gap:4px;min-width:0;opacity:0;transition:opacity var(--t-fast) var(--ease);pointer-events:none}
   .aspect-player.has-loaded-media .player-caption{display:flex}
   .aspect-player.has-loaded-media:hover .player-caption,.aspect-player.has-loaded-media .player-caption:focus-within{opacity:1;pointer-events:auto}
+  /* Touch screens have no hover, so a middle player's tools stay showing. */
+  @media (hover: none){ .aspect-player.has-loaded-media .player-caption{opacity:1;pointer-events:auto} }
   /* The player's A / B badge: a rounded square in the accent green (matches the tools under it). */
   .duet .player-caption .ident{border-radius:4px;background:var(--select-bg);color:var(--select-text)}
   .player-badge{display:none}
@@ -407,6 +416,14 @@ button, input, textarea, select { font: inherit; color: inherit; }
   .duet .sidebar-content :is(.bar,.source-card,.playlist-body){padding-right:calc(var(--panel-x) - var(--sb))}
   .duet .panel-formats .seg{display:flex;margin:0 var(--panel-x)}
   .duet .panel-formats .seg-btn{flex:1;justify-content:center;padding:0 4px}
+  /* Mode switch above the format buttons, with a one-line hint saying what the mode does. */
+  .duet .panel-formats .mode-switch .seg-btn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  /* The chosen mode is a raised neutral tab, not the green "on" of the format buttons, so it reads as a choice of mode. */
+  .duet .mode-switch .seg-btn[aria-checked="true"]{background:var(--surface);color:var(--text);box-shadow:0 1px 2px var(--shadow),0 0 0 1px var(--line)}
+  .duet .mode-switch .seg-btn[aria-checked="false"]:hover{color:var(--text)}
+  .duet .mode-hint{margin:6px var(--panel-x) 10px}
+  /* A preview copy only mirrors the clip: it has no Rotate or Mute of its own (they live on the clip's own player). */
+  .aspect-player.is-mirror .player-caption :is(.player-rotate,.player-mute){display:none}
 
   .duet .source-card{display:flex;flex-direction:column;gap:8px;padding:12px var(--panel-x)}
   .duet .clip-head{display:flex;align-items:flex-start;gap:10px}
@@ -509,16 +526,34 @@ button, input, textarea, select { font: inherit; color: inherit; }
 
   /* Billu the cat, the mascot shared with dev.mishrashish.com: asleep on a quiet shelf line above the credit.
      The shelf is a fixed 44px row, so nothing shifts and he never covers the scrolling Sources / Playlist area.
-     bindBillu() paints his pixel strip (3 sleeping tail poses + sitting) into --billu-sheet; CSS does the rest.
+     bindBillu() paints his pixel strip (10 frames, listed below) into --billu-sheet; CSS draws them, bindBillu() times the extras.
      Visual only, no sound. Reduced motion: he stays asleep and still. */
   .duet .billu-shelf{position:relative;height:44px;margin:0 var(--panel-x)}
   .duet .billu-shelf::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--chip-line) 20%,var(--chip-line) 80%,transparent)}
   .duet .billu{position:absolute;right:12px;bottom:1px;z-index:1;width:69px;height:36px;padding:0;border:0;border-radius:4px;background:none;cursor:pointer}
   .duet .billu-cat,.duet .billu-sprite{display:block;width:100%;height:100%}
-  /* 23 × 12 pixel frames drawn at 3× (69 × 36; was 2× until Session 008). Frame n sits at background-position n/3 of the strip. */
-  .duet .billu-sprite{background:var(--billu-sheet) 0 0/400% 100% no-repeat;image-rendering:pixelated;transform-origin:50% 100%}
-  .duet .billu:not(.is-asleep) .billu-sprite{background-position:100% 0}
+  /* 23 × 12 pixel frames drawn at 3× (69 × 36; was 2× until Session 008). 10 frames since Session 013: frame n sits at
+     background-position n/9 of the strip (0–2 asleep, 3 sitting, 4–6 watching, 7 ear twitch, 8 stretch, 9 yawn). */
+  .duet .billu-sprite{background:var(--billu-sheet) 0 0/1000% 100% no-repeat;image-rendering:pixelated;transform-origin:50% 100%}
+  .duet .billu:not(.is-asleep) .billu-sprite{background-position:calc(300% / 9) 0}
   .duet .billu.is-asleep .billu-sprite{animation:billu-breathe 2.6s ease-in-out infinite,billu-tail 8s step-end infinite}
+  /* Session 013 motions, switched by bindBillu() and updateTransport():
+     watching while clips play (eyes open, blinks), ear twitch and a peek when pointed at while asleep, stretch then yawn now and then. */
+  .duet .billu.is-asleep.is-watching .billu-sprite{background-position:calc(400% / 9) 0;animation:billu-breathe 3.4s ease-in-out infinite,billu-tail-watch 8s step-end infinite}
+  .duet .billu.is-asleep.is-watching :is(.billu-cat,.billu-prrr){animation:none}
+  .duet .billu.is-asleep.is-peek .billu-sprite{background-position:calc(400% / 9) 0;animation:billu-breathe 2.6s ease-in-out infinite}
+  .duet .billu.is-asleep.is-blink .billu-sprite{background-position:0 0;animation:billu-breathe 3.4s ease-in-out infinite}
+  .duet .billu.is-asleep.is-twitch .billu-sprite{background-position:calc(700% / 9) 0;animation:billu-breathe 2.6s ease-in-out infinite}
+  .duet .billu.is-asleep.is-stretch .billu-sprite{background-position:calc(800% / 9) 0;animation:billu-stretch 1.6s ease-in-out}
+  .duet .billu.is-asleep.is-yawn .billu-sprite{background-position:100% 0;animation:none}
+  .duet .billu.is-asleep:is(.is-stretch,.is-yawn) :is(.billu-cat,.billu-prrr){animation:none}
+  @keyframes billu-tail-watch{
+    0%,72%{background-position:calc(400% / 9) 0}
+    74%,78%,82%,86%{background-position:calc(500% / 9) 0}
+    76%,84%{background-position:calc(600% / 9) 0}
+    80%,88%,100%{background-position:calc(400% / 9) 0}
+  }
+  @keyframes billu-stretch{0%{transform:scaleX(.96)}50%{transform:scaleX(1.04)}100%{transform:scaleX(1)}}
   /* The purr: every 11s a soft sub-pixel tremble with a fading "prrr" (same length and delay, so they stay together). */
   .duet .billu.is-asleep .billu-cat{animation:billu-purr 11s linear 3s infinite}
   .duet .billu-prrr{position:absolute;right:3px;bottom:21px;opacity:0;color:var(--muted);font-size:11px;font-style:italic;line-height:1.2;white-space:nowrap;pointer-events:none}
@@ -529,13 +564,15 @@ button, input, textarea, select { font: inherit; color: inherit; }
   @keyframes billu-breathe{50%{transform:scaleY(.94)}}
   @keyframes billu-tail{
     0%,72%{background-position:0 0}
-    74%,78%,82%,86%{background-position:calc(100% / 3) 0}
-    76%,84%{background-position:calc(200% / 3) 0}
+    74%,78%,82%,86%{background-position:calc(100% / 9) 0}
+    76%,84%{background-position:calc(200% / 9) 0}
     80%,88%,100%{background-position:0 0}
   }
   @keyframes billu-purr{0%,14%,100%{translate:0}1%,3%,5%,7%,9%,11%,13%{translate:.75px 0}2%,4%,6%,8%,10%,12%{translate:-.75px 0}}
   @keyframes billu-prrr{0%{opacity:0;translate:0 3px}3%,8%{opacity:1}13%{opacity:0;translate:-4px -3px}100%{opacity:0}}
   @media (prefers-reduced-motion: reduce){.duet .billu.is-asleep :is(.billu-cat,.billu-sprite,.billu-prrr){animation:none}}
+  /* Reduced motion: no animation (beats the Session 013 state rules), but he still opens his eyes while clips play (one still picture). */
+  @media (prefers-reduced-motion: reduce){.duet .billu :is(.billu-cat,.billu-sprite,.billu-prrr){animation:none !important}}
 
   /* Guided tour (Session 010, design: Artifacts/Duet-Guided-Tour/). The whole window dims except one lit part with a green ring;
      Billu's card sits beside it. The overlay catches every click, so nothing behind it can be used while the tour runs.
@@ -558,7 +595,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
   .duet .tour-head{display:flex;align-items:center;gap:12px}
   /* Billu sits up on his own tile: the sitting frame of his pixel strip (--billu-sheet, painted by bindBillu()), at 3×. */
   .duet .tour-billu{position:relative;flex:none;width:56px;height:56px;border-radius:10px;background:var(--field);overflow:hidden}
-  .duet .tour-billu::before{content:"";position:absolute;left:-14px;bottom:6px;width:69px;height:36px;background:var(--billu-sheet) 100% 0/400% 100% no-repeat;image-rendering:pixelated}
+  .duet .tour-billu::before{content:"";position:absolute;left:-14px;bottom:6px;width:69px;height:36px;background:var(--billu-sheet) calc(300% / 9) 0/1000% 100% no-repeat;image-rendering:pixelated}
   .duet .tour-heading{display:flex;flex-direction:column;gap:3px;min-width:0}
   .duet .tour-step{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
   .duet .tour-title{margin:0;font-size:16px;font-weight:600;color:var(--text)}
@@ -576,8 +613,9 @@ button, input, textarea, select { font: inherit; color: inherit; }
   /* Billu's shelf is empty while he guides the tour. */
   .duet.is-touring .billu{visibility:hidden}
 
-  /* Narrow windows: the panel starts folded; opened, it slides over the canvas instead of squeezing it. */
-  @media (max-width: 800px){
+  /* Narrow windows and portrait tablets: the panel starts folded; opened, it slides over the canvas instead of squeezing it.
+     Same test as NARROW_PANEL_QUERY in bindPanelCollapse(); change both together. */
+  @media (max-width: 800px), (orientation: portrait) and (max-width: 1100px){
     .duet .app-shell{grid-template-columns:48px minmax(0,1fr)}
     .duet .app-shell:not(.is-collapsed) .sidebar{position:absolute;top:0;bottom:0;left:0;width:var(--panel-w,280px);z-index:20;box-shadow:8px 0 24px var(--shadow)}
   }
@@ -598,6 +636,19 @@ button, input, textarea, select { font: inherit; color: inherit; }
   .duet .drop-card span{font-size:11px;color:var(--muted)}
   .duet .message-bar{position:absolute;left:50%;bottom:var(--bar-space,72px);transform:translateX(-50%);z-index:4;display:flex;align-items:center;gap:10px;height:40px;max-width:calc(100% - 32px);padding:0 6px 0 12px;border-radius:8px;background:var(--pop);color:#FFFFFF;font-size:12px;white-space:nowrap;box-shadow:0 6px 24px rgba(0,0,0,.3)}
   .duet .message-bar[hidden]{display:none}
+  /* Full screen modes + fade while playing (Session 013). Button #fullscreenMode cycles Off → With tools → Clean; set by applyFullscreenLook(). */
+  .duet .tchip[aria-pressed="true"]{background:var(--select-bg);color:var(--select-text);border-color:transparent}
+  .duet .stage.is-clean .playback-bar,.duet .stage.is-clean .player-caption,.duet .stage.is-clean .player-label,.duet .stage.is-clean .player-meta{display:none !important}
+  .duet .stage.is-fs-fallback{position:fixed;inset:0;z-index:40}
+  .duet .fs-exit{position:absolute;top:12px;right:12px;z-index:5;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px;border:1px solid var(--cv-line);border-radius:8px;background:var(--cv-bar);color:var(--text);font:inherit;font-size:12px;font-weight:500;box-shadow:0 4px 16px var(--cv-frame-shadow);cursor:default}
+  .duet .fs-exit:hover{background:var(--hover)}
+  .duet .fs-exit[hidden]{display:none}
+  /* While clips play the Playback bar and the player buttons drop to 50%, and come back to full when pointed at (or focused by keyboard). */
+  .duet .playback-bar{transition:opacity .4s var(--ease)}
+  .duet .stage.is-playing-media .playback-bar:not(:hover):not(:has(:focus-visible)):not(:has(.speed-list:not([hidden]))){opacity:.5}
+  .duet .player-caption{transition:opacity var(--t-fast) var(--ease),filter .4s var(--ease)}
+  .duet .stage.is-playing-media .player-caption:not(:hover):not(:has(:focus-visible)){filter:opacity(.5)}
+  @media (prefers-reduced-motion: reduce){.duet .playback-bar,.duet .player-caption{transition:none}}
   .duet .message-bar #messageText{overflow:hidden;text-overflow:ellipsis}
   .duet .message-x{color:#FFFFFF}
   .duet .message-x:hover:not(:disabled){background:rgba(255,255,255,.12)}
@@ -635,6 +686,12 @@ button, input, textarea, select { font: inherit; color: inherit; }
 
         <div class="panel-formats" role="group" aria-label="Formats">
           <div class="bar"><h2>Formats</h2></div>
+          <!-- What the players show (Session 011): compare two clips, or preview one clip in every format. Text set by updateModeSwitch(). -->
+          <div id="modeSwitch" class="seg mode-switch" role="radiogroup" aria-label="What the players show">
+            <button type="button" class="seg-btn" role="radio" aria-checked="true" data-mode="compare">Compare A · B</button>
+            <button type="button" class="seg-btn" role="radio" aria-checked="false" data-mode="preview">One clip · all formats</button>
+          </div>
+          <p id="modeHint" class="hint mode-hint" role="status"></p>
           <div class="seg">
             <button class="seg-btn" type="button" data-player-toggle="square" data-tip="Toggle 1:1 player (1)" aria-label="Toggle 1:1 player" aria-pressed="false"><span class="glyph" style="width:11px;height:11px" aria-hidden="true"></span>1:1</button>
             <button class="seg-btn is-active" type="button" data-player-toggle="fourFive" data-tip="Toggle 4:5 player (2)" aria-label="Toggle 4:5 player" aria-pressed="true"><span class="glyph" style="width:9px;height:11px" aria-hidden="true"></span>4:5</button>
@@ -828,7 +885,10 @@ button, input, textarea, select { font: inherit; color: inherit; }
           <span class="vsep" aria-hidden="true"></span>
           <label class="tchip tchip-mute tip-up" data-tip="Mute Clip A (A)"><input type="checkbox" id="muteA" class="visually-hidden" aria-label="Mute Clip A"><svg class="icon-sound" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg><svg class="icon-muted" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"></path></svg><span class="mute-letter" aria-hidden="true">A</span></label>
           <label class="tchip tchip-mute tip-up" data-tip="Mute Clip B (B)"><input type="checkbox" id="muteB" class="visually-hidden" aria-label="Mute Clip B"><svg class="icon-sound" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"></path></svg><svg class="icon-muted" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"></path></svg><span class="mute-letter" aria-hidden="true">B</span></label>
+          <span class="vsep" aria-hidden="true"></span>
+          <button id="fullscreenMode" type="button" class="tchip tchip-icon tip-up tip-end" aria-pressed="false" aria-label="Full screen with tools" data-tip="Full screen with tools (F)"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"></path></svg></button>
         </div>
+        <button id="fsExit" type="button" class="fs-exit" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 16h3v3h2v-5H5v2zm3-8H5v2h5V5H8v3zm6 11h2v-3h3v-2h-5v5zm2-11V5h-2v5h5V8h-3z"></path></svg>Exit full screen</button>
         <div id="mediaBank" class="media-bank" aria-hidden="true">
           <video id="vidA" playsinline preload="auto"></video>
           <audio id="audA" hidden></audio>
@@ -1026,6 +1086,26 @@ let playlistIndex = -1;
 let pendingPlay = false;
 let playRequest = 0;
 
+// Preview formats mode (Session 011, Ashish 2026-11-26): one clip shown in every format that is on, fitted with bars.
+// The clip plays in its own format's player; each other format gets a silent copy (a "mirror" video) kept in step with it.
+// Compare mode (A and B, each in its own format) is untouched. Remembered in this browser (duet.mode).
+let previewMode = false;
+try { previewMode = localStorage.getItem('duet.mode') === 'preview'; } catch (_) { /* Compare until chosen. */ }
+const previewMirrors = new Map(); // format key -> mirror <video>
+
+// The clip being previewed: A, or B while Swap sides (X) is on (or when only B is loaded). null in Compare mode.
+function getPreviewSlot() {
+  if (!previewMode) return null;
+  const order = controls.swapSides.checked ? [media.b, media.a] : [media.a, media.b];
+  return order.find((slot) => slot.source) || null;
+}
+
+function getPreviewLetter() {
+  const slot = getPreviewSlot();
+  if (slot) return slot === media.a ? 'A' : 'B';
+  return controls.swapSides.checked ? 'B' : 'A';
+}
+
 function renderPlaylist() {
   const list = document.getElementById('playlistList');
   // The Playlist section only shows once clips are queued (open or drop 3+); Clear list hides it again.
@@ -1104,12 +1184,16 @@ function updateVideoRotation(slot) {
   const player = aspectPlayers[slot.playerKey];
   const video = slot.video;
   if (!player || !slot.source || slot.source.kind !== 'video') return;
-  const rotation = slot.rotation || 0;
+  applyVideoTurn(video, player.frame, slot.rotation || 0);
+}
+
+// Turns a video inside its frame; a sideways video is sized to the frame's swapped width and height.
+function applyVideoTurn(video, frame, rotation) {
   const sideways = rotation % 180 !== 0;
   video.style.position = rotation ? 'absolute' : '';
   video.style.maxWidth = rotation ? 'none' : '';
-  video.style.width = sideways ? `${player.frame.clientHeight}px` : '100%';
-  video.style.height = sideways ? `${player.frame.clientWidth}px` : '100%';
+  video.style.width = sideways ? `${frame.clientHeight}px` : '100%';
+  video.style.height = sideways ? `${frame.clientWidth}px` : '100%';
   video.style.left = rotation ? '50%' : '';
   video.style.top = rotation ? '50%' : '';
   video.style.transform = rotation ? `translate(-50%, -50%) rotate(${rotation}deg)` : '';
@@ -1120,7 +1204,10 @@ function getPlayers() {
 }
 
 function getLoadedPlayers() {
-  return getPlayers().filter((player) => player && (player.currentSrc || player.src));
+  // In Preview formats only the previewed clip plays; the other one rests (its mirrors follow on their own).
+  const preview = getPreviewSlot();
+  const players = preview ? [preview.active] : getPlayers();
+  return players.filter((player) => player && (player.currentSrc || player.src));
 }
 
 function hasTwoLoadedPlayers() {
@@ -1262,7 +1349,7 @@ function setSource(slot, source) {
 function resetAspectPlayers() {
   Object.values(aspectPlayers).forEach((player) => {
     player.frame.classList.remove('has-media');
-    player.wrapper.classList.remove('has-loaded-media', 'is-loading', 'is-linked');
+    player.wrapper.classList.remove('has-loaded-media', 'is-loading', 'is-linked', 'is-mirror');
     delete player.wrapper.dataset.clip;
     delete player.wrapper.dataset.side;
     const presetNote = player.wrapper.querySelector('.player-preset');
@@ -1314,6 +1401,8 @@ function routeMediaToAspectPlayer(slot, preferredKey) {
   const playerKey = canUsePreferred ? preferredKey : getFirstEnabledPlayerKey(slot);
 
   slot.playerKey = playerKey;
+  // Preview formats decides for itself which clip shows where.
+  if (previewMode) { rerouteLoadedMedia(); return; }
   updatePlayerLayout();
 }
 
@@ -1326,6 +1415,22 @@ function rerouteLoadedMedia(autoDetectFormats = false) {
       slot.detectedRatio = slot.video.videoWidth / slot.video.videoHeight;
     }
   });
+
+  // Preview formats: the previewed clip sits in the format nearest its shape (of those that are on); the other clip
+  // rests, paused and off the canvas. Formats stay as chosen (no auto-switching) and there is no twin.
+  const preview = getPreviewSlot();
+  if (preview) {
+    setTwin(null);
+    [media.a, media.b].forEach((slot) => {
+      if (slot === preview) return;
+      slot.playerKey = null;
+      if (slot.active && !slot.active.paused) slot.active.pause();
+    });
+    const enabledKeys = FORMAT_KEYS.filter((key) => aspectPlayers[key].enabled);
+    preview.playerKey = getBestPlayerAssignments([preview], enabledKeys).get(preview) || enabledKeys[0] || null;
+    updatePlayerLayout();
+    return;
+  }
 
   // Both clips match one format: they share it, A in the format's own player and B in the twin.
   const sharedKey = getSharedFormatKey(slots);
@@ -1787,6 +1892,8 @@ function updatePlayerLayout() {
   const sides = getSidePlayerKeys();
   [['A', sides.a], ['B', sides.b]].forEach(([letter, key]) => {
     if (!key || aspectPlayers[key].wrapper.classList.contains('has-loaded-media')) return;
+    // Preview formats is about one clip, so only its letter is shown.
+    if (previewMode && letter !== getPreviewLetter()) return;
     const wrapper = aspectPlayers[key].wrapper;
     const slot = letter === 'A' ? media.a : media.b;
     const preset = slot.presetRotation || 0;
@@ -1821,11 +1928,114 @@ function updatePlayerLayout() {
       }
     }
   });
+  updatePreviewMirrors();
+  updateModeSwitch();
   updatePlayerMuteButtons();
   updateSourceCardOrder();
   updateSourceLabels();
   updateTransport();
   fitPlayers();
+}
+
+// Preview formats: every format that is on, other than the clip's own player, shows a silent copy of the clip,
+// fitted with bars (the frame's normal object-fit: contain). Copies come and go with the formats and the clip.
+function updatePreviewMirrors() {
+  const preview = getPreviewSlot();
+  const canMirror = preview && preview.source.kind === 'video' && preview.playerKey && preview.active.src;
+  const keys = canMirror ? FORMAT_KEYS.filter((key) => aspectPlayers[key].enabled && key !== preview.playerKey) : [];
+  previewMirrors.forEach((mirror, key) => {
+    if (keys.includes(key) && mirror.src === preview.active.src) return;
+    mirror.pause();
+    mirror.removeAttribute('src');
+    mirror.load(); // lets the browser free the copy's decoder
+    mirror.remove();
+    previewMirrors.delete(key);
+  });
+  if (!keys.length) return;
+  const letter = getPreviewLetter();
+  keys.forEach((key) => {
+    const player = aspectPlayers[key];
+    let mirror = previewMirrors.get(key);
+    if (!mirror) {
+      mirror = document.createElement('video');
+      mirror.className = 'preview-mirror';
+      mirror.muted = true;
+      mirror.playsInline = true;
+      mirror.preload = 'auto';
+      mirror.src = preview.active.src;
+      mirror.addEventListener('loadeddata', () => {
+        const slot = getPreviewSlot();
+        if (slot) syncMirrors(slot.active);
+        showCurrentFrame(mirror);
+      });
+      previewMirrors.set(key, mirror);
+    }
+    if (mirror.parentNode !== player.frame) player.frame.append(mirror);
+    applyVideoTurn(mirror, player.frame, preview.rotation || 0);
+    player.frame.classList.add('has-media');
+    player.wrapper.classList.add('has-loaded-media', 'is-mirror');
+    // A copy has no Rotate / Mute of its own, so it doesn't stand in as an empty side either.
+    delete player.wrapper.dataset.side;
+    const text = `${player.label} · Clip ${letter}, fitted with bars`;
+    const ident = player.wrapper.querySelector('.player-caption .ident');
+    ident.textContent = letter;
+    ident.dataset.tip = text;
+    const format = player.wrapper.querySelector('.player-format');
+    format.textContent = text;
+    format.title = text;
+  });
+  syncMirrors(preview.active);
+}
+
+// Keeps the copies in step with the previewed clip: play / pause, position (nudged only when off by more than
+// a fifth of a second while playing), speed and loop. Called on the clip's own media events.
+function syncMirrors(master) {
+  const preview = getPreviewSlot();
+  if (!preview || preview.active !== master) return;
+  previewMirrors.forEach((mirror) => {
+    if (mirror.readyState < 1) return;
+    mirror.loop = master.loop;
+    if (mirror.playbackRate !== master.playbackRate) mirror.playbackRate = master.playbackRate;
+    if (Math.abs(mirror.currentTime - master.currentTime) > (master.paused ? 0.03 : 0.2)) mirror.currentTime = master.currentTime;
+    if (master.paused && !mirror.paused) mirror.pause();
+    else if (!master.paused && mirror.paused) mirror.play().catch(() => { /* It catches up on the next event. */ });
+  });
+}
+
+// The mode switch and its hint (what the players show right now).
+function updateModeSwitch() {
+  document.querySelectorAll('#modeSwitch [data-mode]').forEach((button) => {
+    button.setAttribute('aria-checked', String((button.dataset.mode === 'preview') === previewMode));
+  });
+  const hint = document.getElementById('modeHint');
+  if (!previewMode) {
+    hint.textContent = 'A and B side by side, each in its own format.';
+    return;
+  }
+  const letter = getPreviewLetter();
+  const other = letter === 'A' ? media.b : media.a;
+  hint.textContent = `Clip ${letter} in every format that's on, fitted with bars.${other.source ? ` X previews Clip ${letter === 'A' ? 'B' : 'A'}.` : ''}`;
+}
+
+// Switching mode pauses everything first, so the clips start together again on the next Play.
+function setPreviewMode(on) {
+  if (on === previewMode) return;
+  bumpSyncSession();
+  stopSync();
+  [media.a.active, media.b.active].forEach((element) => { if (element && !element.paused) element.pause(); });
+  previewMode = on;
+  try { localStorage.setItem('duet.mode', on ? 'preview' : 'compare'); } catch (_) { /* Kept for this tab only. */ }
+  // Formats stay as they are; the clips are placed in them again.
+  rerouteLoadedMedia();
+}
+
+function bindModeSwitch() {
+  document.querySelectorAll('#modeSwitch [data-mode]').forEach((button) => {
+    button.onclick = () => setPreviewMode(button.dataset.mode === 'preview');
+  });
+  [media.a.video, media.b.video].forEach((video) => {
+    ['play', 'pause', 'seeking', 'seeked', 'ratechange', 'timeupdate'].forEach((eventName) => video.addEventListener(eventName, () => syncMirrors(video)));
+  });
 }
 
 // Caption above a loaded player: letter, format, Rotate and Mute.
@@ -1879,6 +2089,7 @@ function hideMessage() {
 // row fits the canvas between its edges and the Playback bar.
 const PLAYER_GAP = 40;        // matches .players-row gap
 const PLAYER_TOOLS_W = 32;    // hover tool column beside the outer players: 24px chips + 8px gap
+const PLAYER_ROW_GAP = 24;    // matches .players-row.is-two-rows row-gap
 // What an empty frame is called while it lies on its side (turned 90° / 270°).
 const TURNED_FRAME_NAMES = {
   square: 'Square 1:1',
@@ -1908,28 +2119,55 @@ function fitPlayers() {
   const keys = getVisiblePlayerKeys();
   const row = controls.playersRow;
   const bar = document.querySelector('.playback-bar');
-  if (bar) {
+  if (bar && bar.offsetParent !== null) {
     // Gap above the bar = gap at the top of the canvas: bar height + its 12px offset + the same 16px as the top padding.
     controls.stage.style.paddingBottom = `${bar.offsetHeight + 12 + parseFloat(getComputedStyle(controls.stage).paddingTop)}px`;
     controls.stage.style.setProperty('--bar-space', `${bar.offsetHeight + 24}px`);
+  } else if (bar) {
+    // Clean full screen hides the bar: same gap at the bottom as at the top.
+    controls.stage.style.paddingBottom = getComputedStyle(controls.stage).paddingTop;
+    controls.stage.style.setProperty('--bar-space', '24px');
   }
   const style = getComputedStyle(row);
-  // The outer players carry their tools beside them at all times (a 24px column + 8px gap on each side), so keep that room.
-  Object.values(aspectPlayers).forEach((player) => player.wrapper.classList.remove('is-first', 'is-last'));
-  if (keys.length) {
-    aspectPlayers[keys[0]].wrapper.classList.add('is-first');
-    aspectPlayers[keys[keys.length - 1]].wrapper.classList.add('is-last');
+  const stageStyle = getComputedStyle(controls.stage);
+  const padX = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+  // Measured from the canvas, not the row: in two rows the row is narrowed on purpose (--row-max-w).
+  const innerW = controls.stage.clientWidth - parseFloat(stageStyle.paddingLeft) - parseFloat(stageStyle.paddingRight) - padX;
+  const innerH = row.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
+  if (!keys.length || innerW <= 0 || innerH <= 0) return;
+  const heightUnits = (key) => getPlayerWidthUnits(key) / getPlayerShapeRatio(key);
+  const unitsWide = (group) => group.reduce((sum, key) => sum + getPlayerWidthUnits(key), 0);
+  // Biggest size at which a group sits side by side: the outer players carry their tools beside them
+  // at all times (a 24px column + 8px gap on each side), so that room is kept on each row.
+  const fitRow = (group, height) => Math.min(
+    (innerW - PLAYER_GAP * (group.length - 1) - 2 * PLAYER_TOOLS_W) / unitsWide(group),
+    height / Math.max(...group.map(heightUnits))
+  );
+  let rows = [keys];
+  let size = fitRow(keys, innerH);
+  // Tall canvases (portrait tablets, phones): two rows when that makes the players clearly bigger (15%+).
+  if (keys.length > 1) {
+    const top = keys.slice(0, Math.ceil(keys.length / 2));
+    const bottom = keys.slice(top.length);
+    const stackedH = (innerH - PLAYER_ROW_GAP) / (Math.max(...top.map(heightUnits)) + Math.max(...bottom.map(heightUnits)));
+    const twoRowSize = Math.min(stackedH, fitRow(top, Infinity), fitRow(bottom, Infinity));
+    if (twoRowSize > size * 1.15) { rows = [top, bottom]; size = twoRowSize; }
   }
-  const toolSpace = 2 * PLAYER_TOOLS_W;
-  const availW = row.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight) - PLAYER_GAP * Math.max(0, keys.length - 1) - toolSpace;
-  const availH = row.clientHeight - parseFloat(style.paddingTop) - parseFloat(style.paddingBottom);
-  if (!keys.length || availW <= 0 || availH <= 0) return;
-  const widthUnits = keys.reduce((sum, key) => sum + getPlayerWidthUnits(key), 0);
-  const tallest = Math.max(...keys.map((key) => getPlayerWidthUnits(key) / getPlayerShapeRatio(key)));
-  const size = Math.floor(Math.max(80, Math.min(availW / widthUnits, availH / tallest)));
+  size = Math.floor(Math.max(80, size));
+  // Each row's outer players get the side tool columns.
+  Object.values(aspectPlayers).forEach((player) => player.wrapper.classList.remove('is-first', 'is-last'));
+  rows.forEach((group) => {
+    aspectPlayers[group[0]].wrapper.classList.add('is-first');
+    aspectPlayers[group[group.length - 1]].wrapper.classList.add('is-last');
+  });
+  row.classList.toggle('is-two-rows', rows.length > 1);
+  const rowWidth = (group) => unitsWide(group) * size + PLAYER_GAP * (group.length - 1) + 2 * PLAYER_TOOLS_W;
+  row.style.setProperty('--row-max-w', rows.length > 1 ? `${Math.ceil(Math.max(...rows.map(rowWidth)) + padX + 1)}px` : 'none');
   row.style.setProperty('--fit-size', `${size}px`);
   clampPlayerOffsets();
   [media.a, media.b].forEach(updateVideoRotation);
+  const preview = getPreviewSlot();
+  if (preview) previewMirrors.forEach((mirror) => applyVideoTurn(mirror, mirror.parentNode, preview.rotation || 0));
 }
 
 // The URL button in Sources shows or hides both URL boxes (this tab only).
@@ -2491,6 +2729,92 @@ function updateTransport() {
   controls.play.disabled = controls.stop.disabled = !players.length;
   controls.play.classList.toggle('is-playing', playing);
   controls.play.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+  controls.stage.classList.toggle('is-playing-media', playing); // fades the Playback bar and player buttons to 50%
+  document.getElementById('billu').classList.toggle('is-watching', playing); // Billu opens his eyes and watches
+}
+
+// Full screen (Session 013): the Playback bar button and F step through Off → With tools → Clean (players only) → Off.
+// Esc leaves from either mode. Uses the browser's full screen on the canvas; where a browser refuses it (some phones),
+// the canvas fills the window instead (.is-fs-fallback) and Esc is handled here.
+const FULLSCREEN_MODES = ['off', 'tools', 'clean'];
+let fullscreenMode = 'off';
+let fullscreenPending = false;
+let fsExitTimer = 0;
+
+function getFullscreenElement() {
+  return document.fullscreenElement || document.webkitFullscreenElement || null;
+}
+
+function setFullscreenMode(mode) {
+  const stage = controls.stage;
+  fullscreenMode = mode;
+  if (mode === 'off') {
+    stage.classList.remove('is-fs-fallback');
+    const exit = document.exitFullscreen || document.webkitExitFullscreen;
+    if (getFullscreenElement() && exit) {
+      try { Promise.resolve(exit.call(document)).catch(() => {}); } catch (error) { /* already left */ }
+    }
+  } else if (!getFullscreenElement() && !stage.classList.contains('is-fs-fallback') && !fullscreenPending) {
+    const request = stage.requestFullscreen || stage.webkitRequestFullscreen;
+    const useFallback = () => { if (fullscreenMode !== 'off') { stage.classList.add('is-fs-fallback'); applyFullscreenLook(); } };
+    if (!request) {
+      useFallback();
+    } else {
+      fullscreenPending = true;
+      let attempt;
+      try { attempt = Promise.resolve(request.call(stage)); } catch (error) { attempt = Promise.reject(error); }
+      attempt.catch(useFallback).finally(() => { fullscreenPending = false; });
+    }
+  }
+  applyFullscreenLook();
+}
+
+function cycleFullscreenMode() {
+  setFullscreenMode(FULLSCREEN_MODES[(FULLSCREEN_MODES.indexOf(fullscreenMode) + 1) % FULLSCREEN_MODES.length]);
+}
+
+// Button state + tooltip say what the next press does. Clean hides the bar and player buttons, so the players get the bar's space.
+function applyFullscreenLook() {
+  controls.stage.classList.toggle('is-clean', fullscreenMode === 'clean');
+  if (fullscreenMode !== 'clean') hideFsExit();
+  const button = document.getElementById('fullscreenMode');
+  const next = { off: 'Full screen with tools', tools: 'Clean full screen · players only', clean: 'Leave full screen' }[fullscreenMode];
+  button.setAttribute('aria-pressed', String(fullscreenMode !== 'off'));
+  button.setAttribute('aria-label', next);
+  button.dataset.tip = `${next} (F)`;
+  fitPlayers();
+}
+
+// In Clean mode a tap or click on the canvas shows "Exit full screen" for 3 seconds (tablets have no Esc key).
+function showFsExit() {
+  document.getElementById('fsExit').hidden = false;
+  clearTimeout(fsExitTimer);
+  fsExitTimer = setTimeout(hideFsExit, 3000);
+}
+
+function hideFsExit() {
+  clearTimeout(fsExitTimer);
+  document.getElementById('fsExit').hidden = true;
+}
+
+function bindFullscreen() {
+  document.getElementById('fullscreenMode').onclick = cycleFullscreenMode;
+  document.getElementById('fsExit').onclick = () => setFullscreenMode('off');
+  const onChange = () => {
+    // Esc (or the browser) left full screen: back to the normal view.
+    if (!getFullscreenElement() && !controls.stage.classList.contains('is-fs-fallback') && fullscreenMode !== 'off') {
+      fullscreenMode = 'off';
+      applyFullscreenLook();
+    }
+  };
+  document.addEventListener('fullscreenchange', onChange);
+  document.addEventListener('webkitfullscreenchange', onChange);
+  controls.stage.addEventListener('pointerdown', (event) => {
+    if (fullscreenMode === 'clean' && !event.target.closest('#fsExit')) showFsExit();
+  }, true);
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && controls.stage.classList.contains('is-fs-fallback')) { event.preventDefault(); setFullscreenMode('off'); }
+  });
 }
 
 function bindControls() {
@@ -2592,7 +2916,8 @@ function bindControls() {
 
   controls.volume.oninput = updateAudioOutputLevels;
 
-  controls.swapSides.onchange = updatePlayerLayout;
+  // In Preview formats, Swap sides also changes which clip is previewed.
+  controls.swapSides.onchange = () => (previewMode ? rerouteLoadedMedia() : updatePlayerLayout());
   document.getElementById('resetView').onclick = resetView;
 
   controls.loop.onchange = () => {
@@ -2649,7 +2974,7 @@ function bindKeyboardShortcuts() {
     { group: 'Formats and players', keys: ['x'], label: 'X', description: 'Swap sides: Clip A and Clip B change places (or Ctrl + drag a player onto the other)', run: () => toggle(controls.swapSides) },
     { group: 'Formats and players', keys: ['0'], label: '0', description: 'Reset: every rotation back to 0° and moved players back in place', run: resetView },
     { group: 'Formats and players', keys: ['r'], label: 'R / Shift+R', description: 'Rotate Clip A / Clip B clockwise 90° (double-click a Rotate button to reset to 0°)', shift: true, run: (event) => rotateClip(event.shiftKey ? media.b : media.a) },
-    { group: 'Formats and players', keys: ['f'], label: 'F', description: 'Toggle canvas fullscreen (Esc exits)', run: () => { const action = document.fullscreenElement ? document.exitFullscreen() : document.getElementById('stage').requestFullscreen?.(); if (action) action.catch(() => {}); } },
+    { group: 'Formats and players', keys: ['f'], label: 'F', description: 'Full screen: with tools → clean (players only) → off (Esc leaves)', run: cycleFullscreenMode },
     { group: 'Audio', keys: ['arrowup', 'arrowdown'], label: '↑ / ↓', description: 'Raise / lower master volume by 5%', repeat: true, run: (event) => changeInput(controls.volume, Number(controls.volume.value) + (event.key === 'ArrowUp' ? .05 : -.05)) },
     { group: 'Audio', keys: ['a'], label: 'A', description: 'Toggle Player A mute', run: () => toggle(controls.muteA) },
     { group: 'Audio', keys: ['b'], label: 'B', description: 'Toggle Player B mute', run: () => toggle(controls.muteB) },
@@ -2905,7 +3230,9 @@ function getSafeZone() {
   const style = getComputedStyle(controls.stage);
   const bar = document.querySelector('.playback-bar').getBoundingClientRect();
   const gap = parseFloat(style.paddingTop);
-  return { left: stage.left + parseFloat(style.paddingLeft), right: stage.right - parseFloat(style.paddingRight), top: stage.top + gap, bottom: bar.top - gap };
+  // Clean full screen hides the bar (zero-size box): use the canvas's bottom padding instead.
+  const bottom = bar.height ? bar.top - gap : stage.bottom - parseFloat(style.paddingBottom);
+  return { left: stage.left + parseFloat(style.paddingLeft), right: stage.right - parseFloat(style.paddingRight), top: stage.top + gap, bottom };
 }
 
 // Where a player would be with no offset. Uses the translate as drawn right now (it may still be sliding back after a reset).
@@ -3294,7 +3621,9 @@ function bindPlayerMove() {
 function bindPanelCollapse() {
   const shell = document.querySelector('.app-shell');
   const toggle = document.getElementById('panelToggle');
-  const narrow = window.matchMedia('(max-width: 800px)');
+  // Narrow windows and portrait tablets (matches the CSS @media rule above the Playback bar styles).
+  const NARROW_PANEL_QUERY = '(max-width: 800px), (orientation: portrait) and (max-width: 1100px)';
+  const narrow = window.matchMedia(NARROW_PANEL_QUERY);
   const savedCollapsed = () => {
     try { return localStorage.getItem('duet.panel') === 'collapsed'; } catch (_) { return false; }
   };
@@ -3321,19 +3650,21 @@ function bindBillu() {
   const billu = document.getElementById('billu');
   const say = document.getElementById('billuSay');
   const COLOURS = { o: '#2a1406', b: '#ea8530', s: '#b4531a', w: '#fff3e0', e: '#3fbf6f', p: '#ff8fb1' };
+  // 10 frames, 23 × 12 each (Session 013 added 4–9; drawn and checked with OS-Scratchpad/2026-11-30-duet-billu-motions/frames.py):
+  // 0–2 asleep (tail poses) · 3 sitting · 4–6 watching (eyes open, tail poses) · 7 ear twitch · 8 stretch · 9 yawn.
   const SPRITE = [
-    '....................... ....................... ....................... ...............o...o...',
-    '....................... ....................... ....................... ..............obo.obo..',
-    '....................... ....................... ....................... ..............obsbsbo..',
-    '....................... ....................... ....................... ..............obebebo..',
-    '....................... ....................... ....................... ..............obwpwbo..',
-    '...............o...o... ...............o...o... ...............o...o... .............oobbwbbo..',
-    '..............obo.obo.. ..............obo.obo.. ..o...........obo.obo.. ............obsbwwbbo..',
-    '........ooooooobsbsbo.. ........ooooooobsbsbo.. .oso....ooooooobsbsbo.. ...........obsbbwwbbo..',
-    '.......obsbbsbbsbobobo. .oo....obsbbsbbsbobobo. .obo...obsbbsbbsbobobo. ...........obbsbwwbbo..',
-    '.oooooobbsbbsbbsbbbpbo. osboooobbsbbsbbsbbbpbo. ..osooobbsbbsbbsbbbpbo. .......oo..obsbbbbbbo..',
-    'osbsbsbbbbbbbbbbbbwbbo. .oosbsbbbbbbbbbbbbwbbo. ...obsbbbbbbbbbbbbwbbo. .......osooobbbobbbbo..',
-    '.oooooooooooooooooooo.. ...oooooooooooooooooo.. ....ooooooooooooooooo.. ........oooooooooooo...',
+    '....................... ....................... ....................... ...............o...o... ....................... ....................... ....................... ....................... .o..................... ...............o...o...',
+    '....................... ....................... ....................... ..............obo.obo.. ....................... ....................... ....................... ....................... oso.................... ..............obo.obo..',
+    '....................... ....................... ....................... ..............obsbsbo.. ....................... ....................... ....................... ....................... obo..ooo............... ..............obsbsbo..',
+    '....................... ....................... ....................... ..............obebebo.. ....................... ....................... ....................... ....................... .oboobsbo.............. ..............obobobo..',
+    '....................... ....................... ....................... ..............obwpwbo.. ....................... ....................... ....................... ....................... ..obbsbbsoo............ ..............obwpwbo..',
+    '...............o...o... ...............o...o... ...............o...o... .............oobbwbbo.. ...............o...o... ...............o...o... ...............o...o... ...................o... ..obsbbsbbsoo...o...... .............oobopobo..',
+    '..............obo.obo.. ..............obo.obo.. ..o...........obo.obo.. ............obsbwwbbo.. ..............obo.obo.. ..............obo.obo.. ..o...........obo.obo.. ...............oo.obo.. ..obbsbbsbbobo.obo..... ............obsbwobbo..',
+    '........ooooooobsbsbo.. ........ooooooobsbsbo.. .oso....ooooooobsbsbo.. ...........obsbbwwbbo.. ........ooooooobsbsbo.. ........ooooooobsbsbo.. .oso....ooooooobsbsbo.. ........ooooooobsbsbo.. ..obsbbsbbsbbsbsbo..... ...........obsbbwwbbo..',
+    '.......obsbbsbbsbobobo. .oo....obsbbsbbsbobobo. .obo...obsbbsbbsbobobo. ...........obbsbwwbbo.. .......obsbbsbbsbebebo. .oo....obsbbsbbsbebebo. .obo...obsbbsbbsbebebo. .......obsbbsbbsbobobo. ..obboooobbbsbebebo.... ...........obbsbwwbbo..',
+    '.oooooobbsbbsbbsbbbpbo. osboooobbsbbsbbsbbbpbo. ..osooobbsbbsbbsbbbpbo. .......oo..obsbbbbbbo.. .oooooobbsbbsbbsbbbpbo. osboooobbsbbsbbsbbbpbo. ..osooobbsbbsbbsbbbpbo. .oooooobbsbbsbbsbbbpbo. ..obbo...obbsbbbpbooo.. .......oo..obsbbbbbbo..',
+    'osbsbsbbbbbbbbbbbbwbbo. .oosbsbbbbbbbbbbbbwbbo. ...obsbbbbbbbbbbbbwbbo. .......osooobbbobbbbo.. osbsbsbbbbbbbbbbbbwbbo. .oosbsbbbbbbbbbbbbwbbo. ...obsbbbbbbbbbbbbwbbo. osbsbsbbbbbbbbbbbbwbbo. ..obbo...obbbbbwbbbwwo. .......osooobbbobbbbo..',
+    '.oooooooooooooooooooo.. ...oooooooooooooooooo.. ....ooooooooooooooooo.. ........oooooooooooo... .oooooooooooooooooooo.. ...oooooooooooooooooo.. ....ooooooooooooooooo.. .oooooooooooooooooooo.. ..oooo...oooooooooooooo ........oooooooooooo...',
   ].map((line) => line.replace(/ /g, ''));
   const strip = document.createElement('canvas');
   strip.width = SPRITE[0].length;
@@ -3365,6 +3696,33 @@ function bindBillu() {
       billu.setAttribute('aria-label', ASLEEP_LABEL);
     }, 3500);
   });
+
+  // Session 013 extras. Asleep: an ear twitch every 7–15s, a peek (eyes open, then a slow close) when pointed at,
+  // a stretch then a yawn every 1–2 minutes. Watching (is-watching, set by updateTransport() while clips play): a blink every few seconds.
+  // None of them run with reduced motion, in a hidden tab, or during the guided tour.
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const quiet = () => calm.matches || document.hidden || document.body.classList.contains('is-touring');
+  const busy = () => billu.matches('.is-stretch, .is-yawn, .is-peek, .is-twitch, .is-blink');
+  const resting = () => billu.matches('.is-asleep:not(.is-watching)') && !busy() && !quiet();
+  const wait = (ms) => new Promise((done) => setTimeout(done, ms));
+  const flash = async (name, ms) => { billu.classList.add(name); await wait(ms); billu.classList.remove(name); };
+  const later = (run, low, high) => setTimeout(run, low + Math.random() * (high - low));
+  const twitch = async () => {
+    if (resting()) { await flash('is-twitch', 220); await wait(160); await flash('is-twitch', 220); }
+    later(twitch, 7000, 15000);
+  };
+  const stretch = async () => {
+    if (resting()) { await flash('is-stretch', 1600); await flash('is-yawn', 1300); }
+    later(stretch, 60000, 120000);
+  };
+  const blink = async () => {
+    if (billu.matches('.is-asleep.is-watching') && !busy() && !quiet()) await flash('is-blink', 160);
+    later(blink, 2500, 6000);
+  };
+  billu.addEventListener('pointerenter', () => { if (resting()) flash('is-peek', 1400); });
+  later(twitch, 5000, 10000);
+  later(stretch, 45000, 90000);
+  later(blink, 3000, 5000);
 }
 
 // Drag the panel's right edge to make it wider or narrower (remembered in this browser). Double-click resets it.
@@ -3455,9 +3813,10 @@ function bindTour() {
         ? "I check the two clips for you. Green means it's the same video, ready to compare. Red means the content or the format is different."
         : "Once both clips are loaded, I check them and a note shows up just below Sources. Green means it's the same video, ready to compare. Red means the content or the format is different."),
       target: () => rectOf(matchNoteShown() ? '#clipMatchNote' : '.panel-sources'), sides: ['right', 'bottom'] },
-    { title: 'Pick your formats', body: 'Turn the 1:1, 4:5, 9:16 and 16:9 players on or off. The keys 1 to 4 do the same.', target: () => rectOf('.panel-formats'), sides: ['right', 'bottom'] },
-    { title: 'Move the players', body: 'Drag a player anywhere. Rotate or mute it from the bar that shows when you point at it. Hold Ctrl and drag A onto B to swap them.', target: playersRect, sides: ['bottom', 'top', 'right', 'left'] },
-    { title: 'Play both at once', body: 'Play, stop and scrub both clips together. Loop, swap sides, reset, change the speed and mute A or B from here.', target: () => rectOf('.playback-bar'), sides: ['top', 'bottom'] },
+    { title: 'Pick a mode and formats', body: 'Compare A · B puts each clip in its own format. One clip · all formats shows one clip (A, or B after Swap sides) in every format that\'s on, with bars, to see how it would sit in each. Turn the 1:1, 4:5, 9:16 and 16:9 players on or off below; the keys 1 to 4 do the same.', target: () => rectOf('.panel-formats'), sides: ['right', 'bottom'] },
+    { title: 'Move the players', body: 'Drag a player anywhere. Rotate or mute it from its bar: point at the player to show it (on a tablet it stays showing). To swap A and B, hold Ctrl and drag A onto B, or press ⇄ in the bar below.', target: playersRect, sides: ['bottom', 'top', 'right', 'left'] },
+    { title: 'Play both at once', body: 'Play, stop and scrub both clips together. Loop, swap sides, reset, change the speed and mute A or B from here. In One clip · all formats, Swap sides (⇄ or X) picks which clip you see.', target: () => rectOf('.playback-bar'), sides: ['top', 'bottom'] },
+    { title: 'Go full screen', body: 'Press once for full screen with tools, again for clean (just the players), once more to leave. F does the same; Esc leaves. In clean, tap anywhere to show an exit button. While clips play, the tools fade to half so the video stands out; point at them to bring them back.', target: () => rectOf('#fullscreenMode'), sides: ['top', 'left'] },
     { title: 'Shortcuts and theme', body: 'Press ? to see every keyboard shortcut. Switch between Dark, Light and System here.', target: () => rectOf('.panel-footer'), sides: ['top', 'right'] },
     { title: "You're all set", body: 'Replay this tour any time from this button. Now go compare something. prrr…', target: () => rectOf('#tourStart'), sides: ['top', 'right'] }
   ];
@@ -3601,7 +3960,9 @@ bindPanelResize();
 bindBillu();
 keepPanelEdge();
 bindSpeedMenu();
+bindFullscreen();
 bindTimeline();
+bindModeSwitch();
 updatePlayerLayout();
 bindControls();
 bindPlayerMove();
